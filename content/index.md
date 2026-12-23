@@ -1,5 +1,6 @@
 ---
-title: CAST FOLDER
+publish: true
+created: 2026-12-23T20:57:01.681Z
+modified: 2026-12-23T20:57:41.524Z
 ---
-
-This file has been created automatically by GitHub Publish plugin. Quartz expects a 'index.md' at the top level to render the home page of your site, feel free to edit the title and write your content!
+Welcome to the CSD cast folder! Where all of your GHA needs are met. :) Enjoy!
